@@ -1,0 +1,381 @@
+===== index.html =====
+
+‹ Menu
+⚙
+Time 30
+Combo ×1
+Score 0
+Lives
+🎮 Game
+🎓 Course
+📖 Fire Safety Blog
+Fire Safety Training
+Hazard
+Hunt
+Pick a drill. Learn by doing, not by slides.
+Today
+📅 Daily Drill Today's challenge — same for everyone Daily
+🎯 Weak Spots Replay what keeps catching you New
+Get certified
+🎓 Fire Awareness Course 6 short modules, final assessment, 12-month certificate New
+🎓 Fire Warden Course Train as a fire warden · own certificate New
+Spot & act
+🔍 Hazard Hunt Spot the fire hazards, room by room
+🧯 Extinguisher Match Pick the right one before it spreads
+🚪 Fire Door Check Inspect a door, find every fault
+🪧 Signage & Wayfinding Know your fire-safety signs
+Know-how
+⚡ Myth-Buster True or false, against the clock
+🏃 Evacuation Sequence Put the steps in the right order
+🚨 Alarm Panel Fire or fault? Choose the response New
+🏠 Smoke Alarms Home fire safety — get the basics right New
+📋 Check Rota Daily, weekly, monthly — when is each check due? New
+♿ PEEP Builder Match the evacuation plan to the person New
+🦺 Marshal Call You are the warden. What do you do? New
+🔥 Fire Spread Contain it and get everyone out New
+Records
+🗂️ My Training Record Download or print your sessions as evidence New
+Your sites
+🏗️ Build Your Site Create your own building to drill on
+Fire safety guides
+Extinguisher colours and chart
+Which extinguisher for which fire
+Fire risk assessment guide
+How often is fire safety training required?
+Fire safety checks schedule
+Fire warden training
+How often are fire drills required?
+Assembly points and roll call
+Verify a certificate
+All guides →
+⚙  Sound & haptics
+Kitchen
+Care Home
+Room 1 / 4 · Hazards 0 / 0
+Ready Tap every fire hazard. Leave the safe items alone.
+Fire 1 / 8
+12
+🔥
+—
+Class A
+Which extinguisher?
+Ready Match the extinguisher to the fire. Get it wrong and it gets worse.
+Fire Door Inspection
+Tap the faults. Found 0 / 0
+Fire door
+keep shut
+Ready Inspect the door. Tap anything that's a fault.
+Build Your Site
+Create a building, add rooms, and mark each item as a hazard or safe. It'll appear in Hazard Hunt.
+Building name
+Icon
++ Add room
+Save building
+Myth 1 / 8
+7
+—
+✓ True
+✕ False
+Ready True or false?
+Evacuation Sequence
+Drill 1 / 3 · —
+Tap the steps in order
+Ready Tap the steps in the correct order.
+Panel 1 / 6
+12
+FAULT
+Zone 3
+—
+What do you do?
+Ready Fire or fault?
+Person 1 / 6
+15
+♿
+—
+What's the right plan?
+Ready Match the plan to the person.
+Sign 1 / 6
+10
+—
+Ready Pick the correct sign.
+Q 1 / 6
+12
+—
+Ready Home smoke alarms — pick the right answer.
+Q 1 / 8
+12
+—
+Ready How often is this check due?
+Call 1 / 8
+15
+🔔
+—
+What do you do?
+Ready You are the warden. Make the call.
+Hazard Hunt · Fire safety training
+Training record
+⬇ Download CSV
+🖨 Print or save as PDF
+A training engagement record from this device, not a formal accredited qualification. Keep it with your fire safety training log.
+Q 1 / 8
+15
+—
+Ready These tripped you up before. Take your time.
+Fire Spread
+Office Floor
+🏃 0 / 0 out 💀 0 🧯 2
+Live Tap a room to evacuate its people. Tap a door to open/close it. Tap a small fire to knock it down.
+Hazard Hunt
+Choose a building
+Back
+Cleared
+Room Cleared
+0 Found
+0s Time left
++0 Bonus
+Next →
+Complete
+All Clear
+Fire Marshal
+You cleared it.
+0 Score
+0 Rooms
+×1 Best combo
+📲 Share my score
+📄 Download certificate
+🗂️ My training record
+A training engagement record — not a formal accredited qualification.
+Back to menu
+🔥
+Fire safety, as a game
+Hazard Hunt
+Train the instincts a real fire needs — in a couple of minutes, on your phone. For fire wardens, care teams, offices and anyone responsible for a building.
+🔍 Spot the hazards. Tap what's wrong in each room before it's too late.
+🧯 Run the drills. Match extinguishers, check fire doors, sequence an evacuation.
+🎖️ Earn your rank. Climb from Trainee to Fire Chief and share your score.
+Start training
+Skip — just show me the menu
+Your certificate
+On a phone, press & hold the image to save it to Photos. Or use the button below.
+⤓ Save / share
+Close
+Settings
+Sound, Haptics & Region
+Sound effects
+Beeps, alarms and chimes
+Haptics
+Vibration on phones
+Region
+UK or US rules in Extinguisher Match and the rules panel
+UK US
+Done
+
+===== courses/fire-awareness/index.html =====
+
+🔥 Hazard Hunt
+Guides Verify a certificate Play
+Online course · UK
+Fire Awareness
+Essential fire safety for every member of staff. Six short modules, quick knowledge checks, then a final assessment for your certificate.
+By the end you will be able to
+Modules
+Start the course
+Your progress is saved on this device. Who it's for: all staff, at induction and as an annual refresher. This is awareness training; it is not a practical extinguisher or fire warden qualification.
+← All modules
+🎮 Practise this in the Hazard Hunt game (opens in a new tab)
+Knowledge check
+Answer all three to complete the module. These don't count towards your final score.
+Complete module
+← All modules
+Final assessment
+Fire Awareness assessment
+Your full name, as it should appear on the certificate
+Submit answers
+⬇ Download certificate
+🖨 Print
+Certificate number
+Anyone can check it at hazardhunt.online/verify . Valid until , when a refresher is due.
+How you did by topic
+Review the topics in red, then try again. You'll get a fresh set of questions.
+Try again
+Review modules
+Hazard Hunt · The 36th Company · Verify a certificate
+
+===== courses/fire-warden/index.html =====
+
+🔥 Hazard Hunt
+Guides Verify a certificate Play
+Online course · UK
+Fire Warden
+Train to be your workplace's fire warden. Six modules, quick knowledge checks, then a final assessment for your certificate. Best taken after Fire Warden.
+By the end you will be able to
+Modules
+Start the course
+Your progress is saved on this device. Who it's for: people appointed as fire wardens or marshals, ideally after Fire Awareness. This is online knowledge training; it does not replace a practical extinguisher session or site-specific briefing on your own building and evacuation plan.
+← All modules
+🎮 Practise this in the Hazard Hunt game (opens in a new tab)
+Knowledge check
+Answer all three to complete the module. These don't count towards your final score.
+Complete module
+← All modules
+Final assessment
+Fire Warden assessment
+Your full name, as it should appear on the certificate
+Submit answers
+⬇ Download certificate
+🖨 Print
+Certificate number
+Anyone can check it at hazardhunt.online/verify . Valid until , when a refresher is due.
+How you did by topic
+Review the topics in red, then try again. You'll get a fresh set of questions.
+Try again
+Review modules
+Hazard Hunt · The 36th Company · Verify a certificate
+
+===== blog/fire-warden-training.html =====
+
+🔥 Hazard Hunt
+Blog Play the game
+← All notes
+Training
+Fire warden training: duties, responsibilities & how often to refresh
+The 36th Company · 6 min read · Updated Oct 2026
+"Fire warden" and "fire marshal" mean the same thing in practice: the person on the floor who prevents fires day to day and takes charge of getting people out when the alarm sounds. It's one of the few roles where the training only proves its worth on the worst day — so it has to be second nature.
+The rules behind this
+Fire Safety Order 2005 · Art. 21
+Fire Safety Order 2005 · Art. 15
+The job, day to day
+Most of a fire warden's value is in the quiet weeks, not the emergency. Routine duties usually include:
+Keeping escape routes and fire exits clear and unlocked.
+Spotting everyday hazards — overloaded sockets, propped fire doors, blocked extinguishers, combustible clutter.
+Checking that alarms, signage, extinguishers and emergency lighting look present and correct (and flagging anything that isn't).
+Knowing who's in the building, including visitors and anyone who needs assistance to evacuate.
+The job, in an emergency
+When the alarm goes, the warden switches into a defined role:
+Encourage a calm, prompt evacuation by the nearest safe route.
+Sweep their designated area — checking rooms, toilets and quiet corners — as far as it's safe to do so.
+Help those on a PEEP, and make sure assisted evacuation happens.
+Get people to the assembly point and support the roll call.
+Report to the person in charge and to the Fire and Rescue Service — who's out, who might not be, and what they know.
+Where the duty comes from
+Article 21 of the Fire Safety Order requires employers to provide staff with adequate fire safety training — when they start, and again when risks change. Article 15 requires the responsible person to nominate competent people to implement evacuation and help others get out. Fire wardens are how most organisations meet both duties in practice.
+Warden, marshal or competent person?
+Neither "fire warden" nor "fire marshal" appears in the Fire Safety Order. The law talks about competent persons : people nominated to carry out firefighting measures (Article 13), to implement the evacuation procedures (Article 15), and to assist the responsible person with fire safety generally (Article 18). A competent person is someone with enough training, experience or knowledge and other qualities to do the job properly. The Home Office guide says that, outside small premises, this usually means appointing fire wardens who help people out of the building and check that their area has been evacuated.
+So the two titles are interchangeable. Some organisations keep "marshal" for people who are also trained to use extinguishers, or use one word for the day role and the other for the evacuation role. That is an internal convention, not a legal distinction, so check what your own emergency plan says and use one word consistently. Write the duties down, name deputies, and make sure the people nominated have been trained. Our guides to assembly points and roll call and to how often fire safety training is required cover what happens after the alarm and how often to train.
+How many wardens do you need?
+There's no single legal number — it's driven by your fire risk assessment. The sensible questions are: is there a trained warden for every area and every floor, on every shift, with enough cover for holidays and sickness? A single warden for a three-storey building is a plan that fails the first time they're off. Bigger sites and higher-risk premises (sleeping accommodation, care settings) need more, and need them better drilled.
+How often should training be refreshed?
+Again, the risk assessment leads — but as a widely used rule of thumb, fire warden training is commonly refreshed every one to three years , with more frequent, lighter-touch practice (fire drills, quick refreshers) in between. Fire services set the bar higher for the warden role itself: London Fire Brigade, for example, advises refresher training every six months for staff with fire safety responsibilities. Treat the formal course interval as the outer limit and fill the gap with regular practice. The trap is treating training as a one-off certificate. Skills fade, layouts change, staff turn over. What matters is that, on any given day, the people with the role can actually do it under pressure — not that a certificate exists in a drawer.
+Little and often beats once and forgotten
+The evidence from every field of training is the same: short, frequent, active practice sticks far better than an annual slideshow. A five-minute drill that makes someone decide — which extinguisher, which door, who to move first — does more for real readiness than an hour of watching. That's the whole idea behind training like a game.
+Train your wardens online: the Hazard Hunt Fire Warden course covers the role, daily checks, evacuation, PEEPs and drills, and ends with a verifiable certificate.
+Related guides
+Fire assembly points and roll call: how to plan and run them
+How often is fire safety training required in the UK?
+How often should fire drills be carried out?
+What is a PEEP? PEEPs and GEEPs explained
+How many fire wardens do I need?
+Fire safety induction for new starters: a day-one checklist
+Turn training into practice
+Hazard Hunt drills the exact instincts a fire warden needs — spotting hazards, choosing extinguishers, checking doors, and running an evacuation — in a couple of minutes a day.
+Play Hazard Hunt →
+This guide is for learning and applies to England & Wales. Always work from the current regulations and your own fire risk assessment; Scotland and Northern Ireland have equivalent regimes.
+Hazard Hunt · a fire-safety training game by The 36th Company.
+← More fire safety notes
+
+===== blog/fire-risk-assessment-checklist.html =====
+
+🔥 Hazard Hunt
+Blog Play the game
+← All notes
+Risk Assessment
+Fire risk assessment checklist for small businesses
+The 36th Company · 6 min read · Updated Oct 2026
+Every UK business needs a fire risk assessment — and the fastest way to make sure you've covered the ground is to work through it step by step. Here's a free checklist built on the government's five-step process.
+The rules behind this
+Fire Safety Order 2005 · Art. 9 GOV.UK 5-step process 5+ staff = written record
+Read this first
+This checklist is a prompt to help you cover the right ground — working through it is not, on its own, your recorded fire risk assessment. Use it alongside the GOV.UK fire safety guide for your type of premises, and record your findings and actions separately. For complex or higher-risk buildings (sleeping accommodation, care, heritage), use a competent assessor.
+Step 1 — Identify the fire hazards
+Sources of ignition
+Heaters, boilers, cooking equipment and hot processes
+Electrical equipment, worn cables, overloaded sockets and adaptors
+Naked flames, candles, and smoking areas
+Lithium-ion battery charging (e-bikes, e-scooters, tools)
+Hot work (welding, grinding) and arson risk (external waste, unsecured areas)
+Sources of fuel
+Paper, packaging, card and general waste
+Textiles, furnishings, foam and plastics
+Flammable liquids, gases, aerosols and solvents
+Are ignition sources and fuel kept well apart?
+Sources of oxygen
+Ventilation, air conditioning and any oxygen/oxidising cylinders
+Step 2 — Identify the people at risk
+Employees, visitors, contractors and members of the public
+Lone workers, night workers and anyone unfamiliar with the layout
+Anyone who would need help to evacuate (mobility, sensory or cognitive needs)
+Anyone working close to a fire hazard
+Step 3 — Evaluate, remove, reduce and protect
+Ignition sources and fuel reduced; good housekeeping in place
+Fire detection and warning fitted, working and tested
+Escape routes clear, wide enough, signed and adequately lit
+Final exit doors open easily from the inside without a key
+Emergency lighting works
+The right firefighting equipment, accessible and in-service
+Fire doors maintained and never propped open
+Fire safety signage present and visible
+Step 4 — Record, plan, inform and train
+Findings recorded in writing (required if you have five or more staff, or a licence)
+An emergency plan for the premises
+Staff given fire safety training, and fire drills carried out and logged
+PEEPs in place for anyone who needs assistance to evacuate
+A logbook of tests, servicing, drills and training
+Step 5 — Review
+Reviewed at least once a year
+Reviewed after any significant change — layout, occupancy, new equipment or processes
+Reviewed after any fire or near-miss
+When to bring in a professional
+A capable responsible person can assess simple, low-risk premises using this checklist and the GOV.UK guides. For anything complex or higher-risk — sleeping accommodation, care settings, tricky escape routes, heritage buildings — a competent fire risk assessor is the sensible (and safer) call. PAS 79 is the methodology the professionals follow.
+Want the reasoning behind each step, not just the checklist? Read our full guide to fire risk assessment for small businesses .
+How to use this checklist
+Print it, take a pen and walk the whole premises, including the places staff rarely go: store rooms, plant rooms, roof spaces, yards and bin stores. Tick what is in place, and write a short note next to anything that is not. Every unticked line is a potential action. Then transfer the actions to a record with an owner and a date, as set out in our small business guide .
+Red flags that need action today
+Don't wait for the formal review for these:
+An exit or escape route blocked, or an exit door locked or needing a key to open from inside.
+A fire door wedged open or not closing fully.
+A fire alarm panel showing a fault or disabled zone.
+Extinguishers missing, discharged or out of the date of their annual service.
+Overloaded sockets, damaged cables or heaters touching stock.
+Lithium-ion batteries charging unattended or overnight in escape routes. See our e-bike battery guide .
+A simple record you can copy
+If you need a fire risk assessment template for a small premises, this layout is enough to start with. Make a table with these columns and one row per finding:
+Area — for example “rear corridor”.
+Hazard found — for example “cardboard stored against fuse board”.
+People at risk — staff, visitors, anyone needing assistance.
+Action — what will be done.
+Owner — a named person.
+Priority and due date — high, medium or low.
+Done — date completed and who checked.
+Add a header with the premises, assessor, date and next review date, and keep each version.
+Adapting it to your type of premises
+Shop or restaurant: pay particular attention to cooking and extraction, stock close to heaters, deliveries blocking exits and busy public areas.
+Office: look at cables and chargers, paper storage, and how visitors find their way out.
+Warehouse or workshop: flammable liquids and gases, battery charging, hot work and forklift trucks.
+Anywhere people sleep: this checklist is not enough on its own. Get a competent assessor.
+After the checklist
+Fixing the gaps is the start, not the end. Build in regular checks , plan drills , appoint and train fire wardens , and keep staff training up to date.
+Related guides
+Fire risk assessment: a simple guide for small businesses
+Fire safety checks: the daily, weekly, monthly and annual schedule
+Fire door checks: how to tell if a door is a fire door
+How often is fire safety training required in the UK?
+Emergency lighting testing: monthly and annual requirements
+Fire safety log book: what to record and a free template
+Fire safety induction for new starters: a day-one checklist
+Commercial kitchen fire safety: grease, gas and extraction
+Sharpen step one
+Step 1 is hazard-spotting — and it's a trained eye, not a form. Hazard Hunt drills exactly that: walk a room, spot what's wrong, before it becomes a fire.
+Play Hazard Hunt →
+This checklist is for learning and applies to England & Wales. It is a prompt, not a substitute for a recorded fire risk assessment or professional advice. Always work from current GOV.UK guidance; Scotland and Northern Ireland have equivalent regimes.
+Hazard Hunt · a fire-safety training game by The 36th Company.
+← More fire safety notes
