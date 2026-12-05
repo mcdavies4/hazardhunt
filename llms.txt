@@ -1,0 +1,10 @@
+# Hazard Hunt
+
+> Hazard Hunt is a free fire-safety training game. Players spot workplace hazards, match the right extinguisher, run evacuation and fire-spread drills, and earn a fire marshal rank. Built for UK fire wardens, care homes, offices and facilities teams.
+
+## Pages
+
+- [Home](https://hazardhunt.online/): play the game
+- [Fire awareness course](https://hazardhunt.online/courses/fire-awareness/)
+- [Fire warden course](https://hazardhunt.online/courses/fire-warden/)
+- [Blog](https://hazardhunt.online/blog/): guides on extinguisher colours, fire risk assessments, fire wardens and fire safety signs
