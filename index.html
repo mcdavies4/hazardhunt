@@ -20,7 +20,7 @@
 <!-- Live domain: https://hazardhunt.online                        -->
 <!-- og-image.png must be hosted at https://hazardhunt.online/og-image.png -->
 <!-- ============================================================= -->
-<meta name="description" content="A free fire-safety training game. Spot workplace hazards, match the right extinguisher, run evacuation and fire-spread drills, and earn your fire marshal rank. Built for UK fire wardens, care homes, offices and facilities teams.">
+<meta name="description" content="A free fire-safety training game with UK, US and Canada rules. Spot hazards, match extinguishers, run evacuation drills and earn your fire marshal rank.">
 <meta name="keywords" content="fire safety training game, fire warden training, fire marshal training, fire safety quiz, evacuation drill, extinguisher training, fire door check, PEEP, workplace fire safety, care home fire safety">
 <meta name="author" content="The 36th Company">
 <meta name="robots" content="index, follow">
@@ -64,7 +64,7 @@
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Any (web browser)",
   "browserRequirements": "Requires JavaScript. Works offline.",
-  "inLanguage": "en-GB",
+  "inLanguage": ["en-GB", "en-US", "en-CA"],
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
   "author": { "@type": "Organization", "name": "The 36th Company" }
@@ -802,8 +802,8 @@
       <div class="switch" id="swHaptics"></div>
     </div>
     <div class="set-row">
-      <div class="sl"><div class="t">Region</div><div class="d">UK or US rules in Extinguisher Match and the rules panel</div></div>
-      <div class="seg" id="regionSeg" role="group" aria-label="Region"><button type="button" data-r="uk">UK</button><button type="button" data-r="us">US</button></div>
+      <div class="sl"><div class="t">Region</div><div class="d">UK, US or Canada rules, emergency numbers and wording in the drills and the rules panel</div></div>
+      <div class="seg" id="regionSeg" role="group" aria-label="Region"><button type="button" data-r="uk">UK</button><button type="button" data-r="us">US</button><button type="button" data-r="ca">CA</button></div>
     </div>
     <button class="btn" id="setClose" style="margin-top:18px;">Done</button>
   </div>
@@ -1202,9 +1202,10 @@
     {}
   ];
   function applyRegion(){
-    const us = settings.region==="us";
-    Object.keys(EXT_UK).forEach(k=>{ Object.assign(EXT[k], EXT_UK[k], us?EXT_US[k]:{}); });
-    SCEN.forEach((sc,i)=>{ Object.assign(sc, JSON.parse(JSON.stringify(SCEN_UK[i])), us?(SCEN_US[i]||{}):{}); });
+    const na = settings.region==="us" || settings.region==="ca";
+    Object.keys(EXT_UK).forEach(k=>{ Object.assign(EXT[k], EXT_UK[k], na?EXT_US[k]:{}); });
+    SCEN.forEach((sc,i)=>{ Object.assign(sc, JSON.parse(JSON.stringify(SCEN_UK[i])), na?(SCEN_US[i]||{}):{}); });
+    TEXT_SETS.forEach((arr,i)=>setDeep(arr, TEXT_UK[i], na));
   }
 
   const DOOR_POINTS = [
@@ -1321,7 +1322,19 @@
   })();
 
   const settings = { sound:true, haptics:true, region:"uk" };
-  try{ const s=JSON.parse(store.get("hh_set")||"{}"); if(typeof s.sound==="boolean")settings.sound=s.sound; if(typeof s.haptics==="boolean")settings.haptics=s.haptics; if(s.region==="us"||s.region==="uk")settings.region=s.region; }catch(e){}
+  try{ const s=JSON.parse(store.get("hh_set")||"{}"); if(typeof s.sound==="boolean")settings.sound=s.sound; if(typeof s.haptics==="boolean")settings.haptics=s.haptics; if(s.region==="us"||s.region==="uk"||s.region==="ca")settings.region=s.region; }catch(e){}
+  /* Localise wording for North America: 999 -> 911, lift -> elevator. Originals are kept so switching back restores UK text. */
+  const TEXT_SETS = [EVAC, ALARM, PEEP, SIGN, SMOKE, MARSHAL, CHECKS, MYTH];
+  const TEXT_UK = JSON.parse(JSON.stringify(TEXT_SETS));
+  function naText(s){ return s.replace(/\b999\b/g,"911").replace(/\blifts\b/g,"elevators").replace(/\bLifts\b/g,"Elevators").replace(/\blift\b/g,"elevator").replace(/\bLift\b/g,"Elevator"); }
+  function setDeep(dst, src, na){
+    Object.keys(src).forEach(k=>{
+      const v=src[k];
+      if(typeof v==="string") dst[k]= na?naText(v):v;
+      else if(v&&typeof v==="object"){ if(!dst[k]||typeof dst[k]!=="object") dst[k]=Array.isArray(v)?[]:{}; setDeep(dst[k], v, na); }
+      else dst[k]=v;
+    });
+  }
   applyRegion();
   function saveSettings(){ store.set("hh_set",JSON.stringify(settings)); }
 
@@ -1513,15 +1526,37 @@
     checks: {u:"/blog/fire-safety-checks-weekly-monthly-annual.html", t:"Fire safety checks: the daily, weekly, monthly and annual schedule"},
     marshal:{u:"/blog/fire-assembly-point-roll-call.html", t:"Fire assembly points and roll call: how to plan and run them"}
   };
+  const REGS_CA = {
+    OFC28:  {c:"Ontario Fire Code · s. 2.8", n:"Fire safety plans"},
+    OFC62:  {c:"Ontario Fire Code · Part 6", n:"Portable fire extinguishers"},
+    S508:   {c:"CAN/ULC-S508", n:"Rating and fire testing of fire extinguishers"}
+  };
+  const MODE_REGS_CA = {
+    ext:    [ {r:"S508", w:"Extinguishers sold in Canada are rated and labelled to this standard. Look for the ULC mark and the class letters: A, B, C, D and K."},
+              {r:"OFC62", w:"Monthly checks of each extinguisher, and an annual inspection by a qualified contractor."} ],
+    checks: [ {r:"OFC62", w:"Monthly extinguisher checks can be recorded on the tag or in a log book. The annual inspection is done by a qualified fire protection contractor."} ],
+    evac:   [ {r:"OFC28", w:"Where a fire safety plan is required, it covers emergency procedures, fire drills and instructing supervisory staff and occupants."} ],
+    marshal:[ {r:"OFC28", w:"The fire safety plan assigns duties to supervisory staff, often called fire wardens, and is reviewed at least every 12 months."} ]
+  };
   function renderRegs(mode){
-    const us = settings.region==="us" && MODE_REGS_US[mode];
-    const list = us ? MODE_REGS_US[mode] : MODE_REGS[mode]; if(!list) return "";
-    const rows = list.map(x=>{ const g=(us?REGS_US:REGS)[x.r]; if(!g) return "";
+    const rg = settings.region;
+    const us = rg==="us" && MODE_REGS_US[mode];
+    const ca = rg==="ca" && MODE_REGS_CA[mode];
+    const list = us ? MODE_REGS_US[mode] : (ca ? MODE_REGS_CA[mode] : MODE_REGS[mode]); if(!list) return "";
+    const tbl = us ? REGS_US : (ca ? REGS_CA : REGS);
+    const rows = list.map(x=>{ const g=tbl[x.r]; if(!g) return "";
       return '<div class="reg-row"><span class="reg-code">'+esc2(g.c)+'</span><span class="reg-note"><b>'+esc2(g.n)+'</b> — '+esc2(x.w)+'</span></div>'; }).join("");
-    const art = (us && mode==="ext") ? {u:"/blog/fire-extinguisher-classes-us.html", t:"Fire extinguisher classes (A, B, C, D, K): the US guide"} : MODE_ARTICLE[mode];
+    let art = MODE_ARTICLE[mode];
+    if(us && mode==="ext") art = {u:"/blog/fire-extinguisher-classes-us.html", t:"Fire extinguisher classes (A, B, C, D, K): the US guide"};
+    if(ca && mode==="ext") art = {u:"/blog/fire-extinguisher-classes-canada.html", t:"Fire extinguisher classes in Canada: ULC ratings explained"};
+    if(ca && mode==="evac") art = {u:"/blog/fire-safety-plan-ontario.html", t:"Fire safety plans in Ontario: who needs one and what it covers"};
+    if(us && mode==="evac") art = {u:"/blog/osha-emergency-action-plan-requirements.html", t:"OSHA emergency action plan requirements explained"};
+    if(us && mode==="checks") art = {u:"/blog/fire-extinguisher-inspection-requirements-osha.html", t:"Fire extinguisher inspection: monthly, annual and six-year checks"};
     const link = art ? '<a class="regs-read" href="'+art.u+'">📖 Read: '+esc2(art.t)+' →</a>' : '';
     const foot = us ? 'Learning references for the United States (federal OSHA and NFPA). State and local fire codes may add requirements — always work from the current regulation or standard.'
-      : (settings.region==="us" ? 'US references for this drill are not added yet, so these are UK (England &amp; Wales) references. Always work from your own local regulation.'
+      : ca ? 'Learning references for Canada, mainly Ontario. Fire codes are set provincially and vary, so always check the code and the fire department in your own province or municipality.'
+      : (rg==="us" ? 'US references for this drill are not added yet, so these are UK (England &amp; Wales) references. Always work from your own local regulation.'
+      : rg==="ca" ? 'Canadian references for this drill are not added yet, so these are UK (England &amp; Wales) references. Always work from your own provincial fire code.'
       : 'Learning references for England &amp; Wales — always work from the current regulation or standard. Scotland &amp; Northern Ireland have equivalent regimes.');
     return '<div class="regs-h">The rules behind this drill</div>'+rows+link+'<div class="regs-foot">'+foot+'</div>';
   }
