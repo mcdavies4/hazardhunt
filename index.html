@@ -1322,7 +1322,15 @@
   })();
 
   const settings = { sound:true, haptics:true, region:"uk" };
-  try{ const s=JSON.parse(store.get("hh_set")||"{}"); if(typeof s.sound==="boolean")settings.sound=s.sound; if(typeof s.haptics==="boolean")settings.haptics=s.haptics; if(s.region==="us"||s.region==="uk"||s.region==="ca")settings.region=s.region; }catch(e){}
+  try{ const s=JSON.parse(store.get("hh_set")||"{}"); if(typeof s.sound==="boolean")settings.sound=s.sound; if(typeof s.haptics==="boolean")settings.haptics=s.haptics; if(s.region==="us"||s.region==="uk"||s.region==="ca"){settings.region=s.region;settings.regionChosen=true;} }catch(e){}
+  /* First visit: default the region from the visitor's time zone. Not saved, so choosing a region in Settings always wins. */
+  if(!settings.regionChosen){
+    try{
+      const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||"");
+      if(/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Whitehorse|Yellowknife|Dawson|Dawson_Creek|Fort_Nelson|Cambridge_Bay|Rankin_Inlet|Resolute|Inuvik|Swift_Current|Thunder_Bay|Nipigon|Rainy_River|Atikokan|Blanc-Sablon|Creston|Pangnirtung)$/.test(tz)) settings.region="ca";
+      else if(/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Yakutat|Menominee|Adak|Metlakatla)$|^America\/(Indiana|Kentucky|North_Dakota)\/|^Pacific\/Honolulu$|^US\//.test(tz)) settings.region="us";
+    }catch(e){}
+  }
   /* Localise wording for North America: 999 -> 911, lift -> elevator. Originals are kept so switching back restores UK text. */
   const TEXT_SETS = [EVAC, ALARM, PEEP, SIGN, SMOKE, MARSHAL, CHECKS, MYTH];
   const TEXT_UK = JSON.parse(JSON.stringify(TEXT_SETS));
@@ -1549,6 +1557,7 @@
     let art = MODE_ARTICLE[mode];
     if(us && mode==="ext") art = {u:"/blog/fire-extinguisher-classes-us.html", t:"Fire extinguisher classes (A, B, C, D, K): the US guide"};
     if(ca && mode==="ext") art = {u:"/blog/fire-extinguisher-classes-canada.html", t:"Fire extinguisher classes in Canada: ULC ratings explained"};
+    if(ca && mode==="marshal") art = {u:"/blog/fire-warden-duties-canada.html", t:"Fire warden duties in Canada: supervisory staff explained"};
     if(ca && mode==="evac") art = {u:"/blog/fire-safety-plan-ontario.html", t:"Fire safety plans in Ontario: who needs one and what it covers"};
     if(us && mode==="evac") art = {u:"/blog/osha-emergency-action-plan-requirements.html", t:"OSHA emergency action plan requirements explained"};
     if(us && mode==="checks") art = {u:"/blog/fire-extinguisher-inspection-requirements-osha.html", t:"Fire extinguisher inspection: monthly, annual and six-year checks"};
